@@ -53,6 +53,8 @@ Route handling is implemented in `src/App.jsx` with the browser History API, not
 - `src/media.js` — public URL resolution for uploaded storefront image paths.
 - `src/MapPicker.jsx` — lazy-loaded map selector for a site location.
 - `src/styles.css` — storefront, admin, and responsive styling.
+- `src/brand-theme.css` — HomeBuildHub's separate coastal-blue/teal and marigold visual theme.
+- `public/homebuildhub-logo.svg` and `public/favicon.svg` — full wordmark and browser icon.
 - `supabase/schema.sql` — fresh-project schema and policies.
 - `supabase/media_uploads_migration.sql` — additive media migration for existing projects.
 - `supabase/make-admin.sql` — assigns the admin app-metadata role to the configured email.
