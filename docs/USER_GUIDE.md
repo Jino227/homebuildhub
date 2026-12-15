@@ -13,8 +13,8 @@ Use the language button in the header to switch between Tamil and English. Your 
 1. Open **Materials** or scroll to the materials catalogue.
 2. Search by product name, Tamil name, brand, or category. Select a category to narrow the list.
 3. Use the sort control to arrange the results by popularity, price, or name.
-4. Open a product for details. Use the quantity controls and **Add** button to put it on your build list.
-5. Open the cart/build list from the cart icon to change quantities or remove items.
+4. Open a product for details, then press **Add** to add one item. A quantity control appears on the card only after that product is in your build list; use its **+** and **−** buttons to adjust the cart quantity.
+5. Open the cart/build list from the cart icon to review items, change quantities, or remove them.
 
 Your build list is saved in this browser on this device. It starts empty on a new device or browser.
 
@@ -53,8 +53,8 @@ Request photos and PDFs are stored in a private upload bucket and are available 
 1. **பொருட்கள்** பகுதியைத் திறக்கவும்.
 2. பொருளின் பெயர், தமிழ் பெயர், பிராண்ட் அல்லது வகையைத் தேடலாம். வகையைத் தேர்வு செய்து பட்டியலைக் குறுக்கலாம்.
 3. விலை அல்லது பெயரின்படி பொருட்களை வரிசைப்படுத்தலாம்.
-4. பொருளைத் திறந்து விவரங்களைப் பார்த்து, அளவைத் தேர்வு செய்து **சேர்** பொத்தானை அழுத்தவும்.
-5. கார்ட் / பொருள் பட்டியலில் அளவை மாற்றலாம் அல்லது பொருளை நீக்கலாம்.
+4. பொருளின் விவரங்களைப் பார்த்து **சேர்** என்பதை அழுத்தினால் ஒரு பொருள் சேரும். கார்ட்டில் சேர்த்த பிறகே அட்டையில் அளவுக் கட்டுப்பாடு தெரியும்; **+** மற்றும் **−** மூலம் அளவை மாற்றலாம்.
+5. கார்ட் / பொருள் பட்டியலைத் திறந்து பொருட்களைப் பார்க்கவும், அளவை மாற்றவும் அல்லது நீக்கவும்.
 
 பொருள் பட்டியல் இந்தச் சாதனத்தின் உலாவியில் சேமிக்கப்படும். புதிய சாதனம் அல்லது உலாவியில் பட்டியல் காலியாகத் தொடங்கும்.
 
