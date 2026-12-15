@@ -1,6 +1,6 @@
 # HomeBuildHub
 
-A responsive materials and home-services storefront with an admin workspace. Customers build a materials list and request a quote; payment is arranged manually after the team confirms pricing.
+A responsive materials and home-services storefront with an admin workspace for a construction business. Customers build a materials list and request a quote; payment is arranged manually after the team confirms pricing.
 
 ## Guides
 
