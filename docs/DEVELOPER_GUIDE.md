@@ -46,6 +46,8 @@ Do not run `ALTER TABLE storage.objects ENABLE ROW LEVEL SECURITY`; Supabase Sto
 
 Route handling is implemented in `src/App.jsx` with the browser History API, not React Router. Configure the production static host to rewrite unknown application paths to `index.html`; otherwise direct navigation or refresh on `/admin/login` may return a host-level 404. The admin role is checked both by the login UI and the database/storage RLS policies.
 
+For Netlify, `public/_redirects` provides the SPA fallback. Set the build command to `npm run build`, the publish directory to `dist`, and add `VITE_SUPABASE_URL` plus `VITE_SUPABASE_PUBLISHABLE_KEY` in the site's environment variables. Redeploy after adding or changing environment variables; local `.env` values are not automatically sent to Netlify.
+
 ## Main source files
 
 - `src/App.jsx` — storefront sections, modals, product cards, admin login/workspace, SEO metadata, and route changes.

@@ -26,7 +26,8 @@ A responsive materials and home-services storefront with an admin workspace for 
 ## Admin route
 
 - Admin sign-in is at `/admin/login` (for local development, `http://localhost:5173/admin/login`). There is no admin login link in the customer storefront.
-- After successful sign-in, the workspace route is `/admin`. Configure the deployed static host to serve `index.html` for these app routes.
+- After successful sign-in, the workspace route is `/admin`. Netlify's SPA fallback is in `public/_redirects` and is copied into `dist/` during the build.
+- In Netlify, use build command `npm run build` and publish directory `dist`. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY` under **Site configuration → Environment variables**, then redeploy after changing them.
 
 ## Supabase setup
 
