@@ -16,6 +16,7 @@ create table if not exists public.products (
   tone text,
   description text,
   icon text,
+  sizes jsonb not null default '[]'::jsonb,
   active boolean not null default true,
   updated_at timestamptz not null default now()
 );
@@ -24,6 +25,7 @@ alter table public.products add column if not exists name_ta text;
 alter table public.products add column if not exists stock integer not null default 0;
 alter table public.products add column if not exists image_url text;
 alter table public.products add column if not exists image_path text;
+alter table public.products add column if not exists sizes jsonb not null default '[]'::jsonb;
 
 create table if not exists public.requests (
   id uuid primary key default gen_random_uuid(),
@@ -54,9 +56,14 @@ create table if not exists public.store_settings (
 create table if not exists public.custom_categories (
   id text primary key,
   name text not null,
+  image_url text,
+  image_path text,
   active boolean not null default true,
   updated_at timestamptz not null default now()
 );
+
+alter table public.custom_categories add column if not exists image_url text;
+alter table public.custom_categories add column if not exists image_path text;
 
 -- Additive migrations keep this script safe to rerun on an earlier HomeBuildHub setup.
 alter table public.requests add column if not exists location jsonb;
@@ -93,7 +100,7 @@ create policy "Authenticated team can manage requests" on public.requests for al
 drop policy if exists "Authenticated team can manage settings" on public.store_settings;
 create policy "Authenticated team can manage settings" on public.store_settings for all to authenticated using ((auth.jwt()->'app_metadata'->>'role') = 'admin') with check ((auth.jwt()->'app_metadata'->>'role') = 'admin');
 drop policy if exists "Anyone can browse active categories" on public.custom_categories;
-create policy "Anyone can browse active categories" on public.custom_categories for select to anon, authenticated using (active = true);
+create policy "Anyone can browse active categories" on public.custom_categories for select to anon, authenticated using (true);
 drop policy if exists "Authenticated team can manage categories" on public.custom_categories;
 create policy "Authenticated team can manage categories" on public.custom_categories for all to authenticated using ((auth.jwt()->'app_metadata'->>'role') = 'admin') with check ((auth.jwt()->'app_metadata'->>'role') = 'admin');
 
