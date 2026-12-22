@@ -1,12 +1,12 @@
 # HomeBuildHub Customer Guide
 
-HomeBuildHub helps customers in Kanyakumari find building materials and request help with home projects. Use the website in English or Tamil. The team confirms the final quote and arranges payment directly; the website does not take online payments.
+HomeBuildHub helps customers in Kanyakumari and Thiruvananthapuram districts find building materials and request help with home projects. Use the language selector to choose English, Tamil or Malayalam. The team confirms the final quote and arranges payment directly; the website does not take online payments.
 
 ## English
 
 ### Choose a language
 
-Use the language button in the header to switch between Tamil and English. Your choice is remembered on this device.
+Use the language selector in the header to choose English, Tamil or Malayalam. Your choice is remembered on this device.
 
 ### Browse and select materials
 
@@ -73,3 +73,7 @@ Request photos and PDFs are stored in a private upload bucket and are available 
 சுயவிவர ஐகானில் பெயர், மொபைல் எண், பின்கோடு, முகவரி மற்றும் இடத்தை இந்தச் சாதனத்தில் சேமிக்கலாம். வாடிக்கையாளர் கணக்கு உள்நுழைவு மற்றும் பல சாதனங்களில் கோரிக்கைகளைப் பார்ப்பது தற்போது கிடைக்காது.
 
 கோரிக்கையுடன் அனுப்பும் புகைப்படங்கள் மற்றும் PDF கோப்புகள் தனிப்பட்ட சேமிப்பகத்தில் வைக்கப்படும். கடையில் காட்டப்படும் பொருள் புகைப்படங்கள் பொதுவாகப் பார்க்கக்கூடியவை.
+
+## Malayalam
+
+The header language selector includes Malayalam. Customers can use it across the storefront and quote request flow. Service requests accept Kanyakumari district pincodes (629xxx) and Thiruvananthapuram district pincodes (695xxx).

@@ -28,7 +28,7 @@ const seedProducts = [
   {id:'p24',name:'S.S. Handrail · 304 grade',category:'stainless',brand:'Made to measure',unit:'per running ft',price:950,tag:'Site measurement',tone:'tone-steel'},
   {id:'p25',name:'GI Pipe · Medium class',category:'steel-pipes',brand:'Jindal',unit:'6 metre length',price:1380,tag:'Site essential',tone:'tone-steel'},
 ]
-const initial = {products:seedProducts.map(p=>({...p,stock:12})),requests:[],customCategories:[],profile:{}}
+const initial = {products:seedProducts.map(p=>({...p,stock:12})),requests:[],customCategories:[],profile:{},settings:{businessName:'HomeBuildHub',supportPhone:'7550296755',whatsapp:'7550296755',serviceArea:'Kanyakumari district, Tamil Nadu · Thiruvananthapuram district, Kerala',language:'Tamil',notificationEmail:'hubhomebuild@gmail.com',quoteNote:'Prices confirmed by phone before ordering'}}
 const Ctx=createContext(null)
 const url=import.meta.env.VITE_SUPABASE_URL
 const key=import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY||import.meta.env.VITE_SUPABASE_ANON_KEY

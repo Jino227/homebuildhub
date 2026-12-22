@@ -96,3 +96,7 @@ For Netlify, `public/_redirects` provides the SPA fallback. Set the build comman
 - Configure SPA history fallback on the hosting provider and test `/admin/login` after deploy.
 - Add a sitemap, Search Console verification, and analytics for the production domain if required.
 - Customer profiles and request history are local only. Build authenticated customer ownership before promising account-based tracking.
+
+## Languages and service area
+
+The customer language selector supports English (`en`), Tamil (`ta`) and Malayalam (`ml`); the preference is saved in `localStorage`. Store contact defaults are in `src/store.jsx` and can be edited in Admin → Settings. Current defaults: phone and WhatsApp `7550296755`, notification/contact email `hubhomebuild@gmail.com`, and Kanyakumari plus Thiruvananthapuram districts. Quote form pincode validation accepts `629xxx` and `695xxx`. The admin Orders & quotes table provides a `tel:` link to call each customer.
