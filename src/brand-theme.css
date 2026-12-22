@@ -42,6 +42,8 @@ select:focus-visible, textarea:focus-visible {
 .icon-btn { color: var(--brand-navy); }
 .icon-btn:hover { color: var(--brand-teal); background: #e9f3f3; }
 .language-toggle { color: var(--brand-navy); border-color: #cddadb; background: #f8fbfa; }
+.request-call-link { display: inline-flex; margin-top: 6px; color: var(--brand-teal); font-size: 12px; font-weight: 700; text-decoration: none; }
+.request-call-link:hover { text-decoration: underline; }
 .language-toggle:hover { border-color: var(--brand-teal); background: #e7f3f1; }
 
 /* Teal, navy, and amber controls */
